@@ -1,0 +1,11 @@
+C:\Users\UCLAB809\source\repos\BibliotecaArreglo\Array\bin\Debug\Array.exe.config
+C:\Users\UCLAB809\source\repos\BibliotecaArreglo\Array\bin\Debug\Array.exe
+C:\Users\UCLAB809\source\repos\BibliotecaArreglo\Array\bin\Debug\Array.pdb
+C:\Users\UCLAB809\source\repos\BibliotecaArreglo\Array\bin\Debug\BibliotecaArreglo.dll
+C:\Users\UCLAB809\source\repos\BibliotecaArreglo\Array\bin\Debug\BibliotecaArreglo.pdb
+C:\Users\UCLAB809\source\repos\BibliotecaArreglo\Array\obj\Debug\Array.csproj.AssemblyReference.cache
+C:\Users\UCLAB809\source\repos\BibliotecaArreglo\Array\obj\Debug\Array.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB809\source\repos\BibliotecaArreglo\Array\obj\Debug\Array.csproj.Up2Date
+C:\Users\UCLAB809\source\repos\BibliotecaArreglo\Array\obj\Debug\Array.exe
+C:\Users\UCLAB809\source\repos\BibliotecaArreglo\Array\obj\Debug\Array.pdb
+C:\Users\UCLAB809\source\repos\BibliotecaArreglo\Array\obj\Debug\Array.exe.config
